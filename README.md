@@ -1,14 +1,14 @@
 ## Hello World, my name is Alex 👋🌎
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=alexei-dayrit&count_private=true&show_icons=true&include_all_commits=true&hide=contribs&theme=react)
+![GitHub contribution stats](https://streak-stats.demolab.com/?user=alexei-dayrit&theme=react)
 
-- 📚 Stack - JavaScript, React, Node.js Express, PostgreSQL, HTML5, CSS3
-- 💻 Working on - Learning all things React
-- 🔍 Focusing on - Updating my Foodies web app with more features
+- 📚 Stack - React, TypeScript, Next.js, Node.js, Flutter, Firebase, PostgreSQL
+- 💻 Working on - The backend and Flutter app at Clozure, an end-of-life planning app
+- 🔍 Focusing on - Backend architecture, security and LLM features
 
 ## About Me 💬
 
-I'm Alexei, a software engineer who is always trying to learn and improve every day. I graduated from University of California, Irvine with a bachelor's in psychology, but quickly realized I was interested in programming and started my journey ⛵️. Now, I'm pursuing a BS in Computer Science from Western Governors University (expected graduation of April 2026). 
+I'm Alex, a full-stack web and mobile software engineer. I graduated from the University of California, Irvine with a bachelor's in psychology, then realized I was interested in programming and started my journey ⛵️. I'm now pursuing a BS in Computer Science at Western Governors University (expected 2027).
 
 I love creating interactive apps and I'm excited to add my twist to the endless projects out on the web.
 
@@ -23,7 +23,12 @@ I love creating interactive apps and I'm excited to add my twist to the endless 
 ## Technologies 🤖
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23DD2C00.svg?style=for-the-badge&logo=firebase&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -39,8 +44,6 @@ I love creating interactive apps and I'm excited to add my twist to the endless 
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
 ## Let's Connect 📲
 
