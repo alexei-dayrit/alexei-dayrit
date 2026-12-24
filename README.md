@@ -44,10 +44,10 @@ I love creating interactive apps and I'm excited to add my twist to the endless 
 
 ## Let's Connect 📲
 
-<a href="https://www.linkedin.com/in/alexei-dayrit" target="">
+<a href="https://www.linkedin.com/in/alex-dayrit" target="">
   <img src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white'/>
 </a>
 
-<a href="mailto:alexeigdayrit@gmail.com" target="">
+<a href="mailto:alexdayrit.dev@gmail.com" target="">
   <img src='https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white'/>
 </a>
